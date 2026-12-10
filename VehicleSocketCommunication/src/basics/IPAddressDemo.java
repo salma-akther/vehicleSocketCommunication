@@ -4,7 +4,10 @@ import java.net.InetAddress;
 import java.net.UnknownHostException;
 
 public class IPAddressDemo {
-
+    /*
+     Java provides a built-in class called InetAdress
+     for working with IP Adresses and hostname
+     */
     public static void main(String[] args) {
 
         String[] addresses = {
